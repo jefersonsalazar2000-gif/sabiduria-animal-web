@@ -1,0 +1,2 @@
+import React from 'react';
+export function Button({asChild=false,className='',children,...props}){const base='inline-flex items-center justify-center px-4 py-2 rounded-2xl font-semibold transition shadow ';const cls=className||'bg-black text-white hover:bg-black/80';if(asChild&&React.isValidElement(children)){return React.cloneElement(children,{className:(children.props.className||'')+' '+base+cls,...props});}return <button className={base+cls}{...props}>{children}</button>}
